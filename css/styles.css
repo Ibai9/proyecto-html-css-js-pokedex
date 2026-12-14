@@ -91,17 +91,6 @@ y margin left se hace que el place holder de mueva a la izquierda y metes ahi la
     height: auto;
 }
 
-/* main article {
-    margin: 2rem;
-} */
-
-.tipo_hierva {
-    background-color: var(--color-grass);
-}
-
-.tipo_fuego {
-    background-color: var(--color-fire);
-}
 
 /* para que la informacion/elementos que estan dentro del articulo esten ordenados en una columna */
 article{
@@ -139,8 +128,8 @@ article .info_general p{
 article .imagen_pokemon {
     position: relative;
     align-self: center;
-    height: 15rem;
-    width: auto;
+    height: auto;
+    width: 20rem;
     max-width: 100%;
     margin-bottom: -6rem;
 }
@@ -168,22 +157,6 @@ article .tipo div{
     display: flex;
     padding: 1rem;
     border-radius: 1rem;
-}
-
-article .tipo .caja_de_grass{
-    background-color: var(--color-grass);
-}
-
-article .tipo .caja_de_poison{
-    background-color: var(--color-poison);
-}
-
-article .tipo .caja_de_fire{
-    background-color: var(--color-fire);
-}
-
-article .tipo .caja_de_flying{
-    background-color: var(--color-flying);
 }
 
 article .tipo img{
